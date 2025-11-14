@@ -9,6 +9,7 @@ streamlit
 scikit-learn
 nltk
 gensim
-tensorflow == 2.15.0
+tensorflow == 2.20.0
 tensorboard
+
 ipykernel
